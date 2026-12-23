@@ -13,6 +13,7 @@
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) {
   --cw-ink: #17191a;
   --cw-ink-soft: #252628;
+  --cw-header-text: #f5eee1;
   --cw-paper: #f5eee1;
   --cw-paper-ink: #302a26;
   --cw-red: #b43935;
@@ -55,7 +56,7 @@
   border: 1px solid rgba(200, 164, 122, .36);
   border-top: 3px solid var(--cw-red);
   border-radius: 12px;
-  color: var(--cw-paper) !important;
+  color: var(--cw-header-text) !important;
   padding: clamp(14px, 2.4vw, 30px);
   margin: 0 0 1.25rem;
   box-shadow: 0 9px 24px rgba(0, 0, 0, .13);
@@ -63,7 +64,7 @@
 
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .avatar-container,
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-container {
-  color: var(--cw-paper) !important;
+  color: var(--cw-header-text) !important;
   background: transparent !important;
 }
 
@@ -86,14 +87,14 @@
   align-items: baseline;
   gap: .2em;
   max-width: none !important;
-  color: var(--cw-paper) !important;
+  color: var(--cw-header-text) !important;
 }
 
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .username .Player-username {
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(1.25rem, 2.1vw, 1.65rem);
   font-weight: 600;
-  color: var(--cw-paper) !important;
+  color: var(--cw-header-text) !important;
   letter-spacing: -.025em;
   flex: 0 0 auto !important;
   overflow: visible !important;
@@ -121,12 +122,12 @@
 }
 
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .country-line {
-  color: var(--cw-paper) !important;
+  color: var(--cw-header-text) !important;
 }
 
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-title {
   font-family: Georgia, "Times New Roman", serif;
-  color: var(--cw-paper) !important;
+  color: var(--cw-header-text) !important;
   font-weight: 500;
   border-bottom: 1px solid rgba(200, 164, 122, .28);
   padding-bottom: .6rem;
@@ -137,7 +138,7 @@
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-grid .title,
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry,
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry .rating {
-  color: var(--cw-paper) !important;
+  color: var(--cw-header-text) !important;
 }
 
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry {
@@ -159,6 +160,11 @@
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-container a {
   color: var(--cw-red-light) !important;
   text-decoration-color: var(--cw-brass);
+}
+
+/* Contraste de los elementos secundarios en la cabecera oscura. */
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-container .toggle-label {
+  color: var(--cw-muted) !important;
 }
 
 /* Biografía: papel de aspecto artesanal y homenaje intacto.
@@ -253,6 +259,87 @@
   text-underline-offset: .15em;
 }
 
+/* Accesos externos: dos tarjetas enlazables a partir de enlaces Markdown.
+   Al estar juntos en un mismo párrafo, no requieren HTML ni clases extra.
+   Los enlaces siguen siendo utilizables aunque el CSS no se cargue. */
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: .85rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: Nunito, system-ui, sans-serif;
+  font-style: normal;
+}
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) > br {
+  display: none;
+}
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) > a {
+  display: flex;
+  box-sizing: border-box;
+  min-height: 76px;
+  min-width: 0;
+  align-items: center;
+  gap: .65rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--cw-panel-rule);
+  border-left: 3px solid var(--cw-red);
+  border-radius: 7px;
+  background: var(--cw-panel) !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, .08);
+  color: var(--cw-panel-ink) !important;
+  text-decoration: none !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) > a[href*="dansubaduk.club"] {
+  border-left-color: var(--cw-chart-win);
+}
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) > a:hover {
+  background: var(--cw-panel-head) !important;
+  border-color: var(--cw-link);
+  text-decoration: underline !important;
+  text-underline-offset: .2em;
+}
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) > a::before {
+  content: "";
+  display: grid;
+  place-items: center;
+  flex: 0 0 38px;
+  height: 38px;
+  box-sizing: border-box;
+  border-radius: 7px;
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  font-size: 1rem;
+  color: #fff7ec;
+}
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) > a[href*="dansubaduk.club"]::before {
+  background:
+    radial-gradient(circle at 34% 35%, #202322 0 21%, transparent 23%),
+    radial-gradient(circle at 67% 66%, #f5eee1 0 21%, transparent 23%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.13) 0 1px, transparent 1px 9px),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.13) 0 1px, transparent 1px 9px),
+    #476c56;
+}
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) > a[href*="youtube.com/"]::before {
+  content: "▶";
+  background: #ad5144;
+}
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(> a[href*="dansubaduk.club"]):has(> a[href*="youtube.com/"]) > a::after {
+  content: "↗";
+  margin-left: auto;
+  flex: 0 0 auto;
+  font-family: system-ui, sans-serif;
+  color: var(--cw-link);
+  font-size: .85rem;
+}
+
 /* Historial y actividad: decoración ligera para no alterar la
    legibilidad, los colores semánticos ni la funcionalidad de OGS. */
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) h2,
@@ -302,7 +389,10 @@
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .ratings-chart svg .strong-losses { fill: var(--cw-chart-loss) !important; }
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .ratings-chart svg .weak-losses { fill: var(--cw-chart-loss-light) !important; }
 .User.container:has(.profile-card .username a[data-player-id="1906421"]) .ratings-chart svg .pie { stroke: var(--cw-panel) !important; }
-.User.container:has(.profile-card .username a[data-player-id="1906421"]) .ratings-chart svg .axis .tick text { fill: var(--cw-chart-ink) !important; }
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .ratings-chart svg .axis .tick text,
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .ratings-chart svg > g > text:not(.date-legend-text) {
+  fill: var(--cw-chart-ink) !important;
+}
 
 /* Respeta la preferencia del visitante: papel cálido con el tema claro;
    laca tostada y acentos de cobre con el oscuro. */
