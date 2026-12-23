@@ -1,0 +1,275 @@
+/*
+ * EL CAMINO DEL GUERRERO · GoInfluenchess
+ * Tema de perfil para Online Go Server (OGS), jugador 1906421.
+ *
+ * No requiere imágenes, fuentes, scripts ni otros recursos externos.
+ * Preserva las funciones, las gráficas y los datos originales de OGS.
+ * Todos los selectores están limitados al perfil indicado.
+ */
+
+/* Papel, tinta, bermellón y cobre. La capa de fondo es translúcida
+   para respetar el tema claro u oscuro elegido por cada visitante. */
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) {
+  --cw-ink: #17191a;
+  --cw-ink-soft: #252628;
+  --cw-paper: #f5eee1;
+  --cw-paper-ink: #302a26;
+  --cw-red: #b43935;
+  --cw-red-light: #ee9480;
+  --cw-brass: #c8a47a;
+  --cw-muted: #c9c1b6;
+  --cw-line: rgba(165, 111, 82, .25);
+  background-image: linear-gradient(180deg, rgba(160, 65, 38, .045), transparent 34rem);
+  background-repeat: no-repeat;
+  padding-top: 1.1rem;
+  padding-bottom: 2rem;
+}
+
+/* Cabecera: laca negra, sol de bermellón y líneas inspiradas en el goban.
+   El motivo es puramente CSS y no depende de la conexión a otra web. */
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card {
+  position: relative;
+  box-sizing: border-box;
+  background-color: var(--cw-ink) !important;
+  background-image:
+    linear-gradient(90deg, transparent 0%, rgba(23, 25, 26, .24) 38%, #17191a 67%),
+    radial-gradient(circle at 23% 52%, #8d2928 0%, #a73732 12%, #732b2b 23%, transparent 23.4%),
+    repeating-linear-gradient(90deg, rgba(214, 175, 125, .055) 0px, rgba(214, 175, 125, .055) 1px, transparent 1px, transparent 31px),
+    repeating-linear-gradient(0deg, rgba(214, 175, 125, .055) 0px, rgba(214, 175, 125, .055) 1px, transparent 1px, transparent 31px),
+    linear-gradient(140deg, #34302b, #17191a 65%) !important;
+  border: 1px solid rgba(200, 164, 122, .36);
+  border-top: 3px solid var(--cw-red);
+  border-radius: 12px;
+  color: var(--cw-paper) !important;
+  padding: clamp(14px, 2.4vw, 30px);
+  margin: 0 0 1.25rem;
+  box-shadow: 0 9px 24px rgba(0, 0, 0, .13);
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .avatar-container,
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-container {
+  min-width: 0;
+  color: var(--cw-paper) !important;
+  background: transparent !important;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .username a[data-player-id="1906421"] {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: .3em;
+  color: var(--cw-paper) !important;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .username .Player-username {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.35rem, 2.4vw, 2.15rem);
+  font-weight: 600;
+  color: var(--cw-paper) !important;
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .username .Player-rank {
+  color: var(--cw-brass) !important;
+  font-size: .85em;
+  white-space: nowrap;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .avatar-container > img.PlayerIcon {
+  box-sizing: border-box;
+  background: #fff;
+  border: 2px solid var(--cw-brass);
+  border-radius: 12px;
+  box-shadow: 0 0 0 5px rgba(23, 25, 26, .25), 0 12px 25px rgba(0, 0, 0, .34);
+  object-fit: contain;
+  max-width: 100%;
+  margin: .65rem 0;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .country-line {
+  color: var(--cw-paper) !important;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .avatar-subtext:empty::after {
+  content: "EL CAMINO DEL GUERRERO";
+  display: block;
+  margin: .5rem .3rem;
+  color: var(--cw-brass);
+  font-size: .73rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .13em;
+  text-align: center;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-title {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--cw-paper) !important;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(200, 164, 122, .28);
+  padding-bottom: .6rem;
+}
+
+/* Clasificaciones: mantener visibles los valores y los estados activos. */
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-grid,
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-grid .title,
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry,
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry .rating {
+  color: var(--cw-paper) !important;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry {
+  border-radius: 5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry.active {
+  background: rgba(180, 57, 53, .24) !important;
+  border-color: var(--cw-red-light) !important;
+  box-shadow: inset 0 0 0 1px var(--cw-red-light);
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry.unset,
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .rating-entry.unset .rating {
+  color: var(--cw-muted) !important;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card .ratings-container a {
+  color: var(--cw-red-light) !important;
+  text-decoration-color: var(--cw-brass);
+}
+
+/* Biografía: papel de aspecto artesanal y homenaje intacto.
+   Se distingue el texto que aparece antes del separador horizontal
+   del resto de la presentación. No se sustituye ningún texto existente. */
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .Card:has(.about-container) {
+  background: var(--cw-paper) !important;
+  background-image:
+    radial-gradient(ellipse at 98% 0%, rgba(181, 84, 48, .10), transparent 45%),
+    linear-gradient(115deg, rgba(114, 81, 53, .04), transparent 70%) !important;
+  border: 1px solid rgba(143, 96, 65, .25);
+  border-left: 4px solid var(--cw-red);
+  border-radius: 10px;
+  color: var(--cw-paper-ink) !important;
+  padding: clamp(15px, 2.4vw, 30px) !important;
+  box-shadow: 0 5px 16px rgba(35, 25, 18, .10);
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown {
+  color: var(--cw-paper-ink) !important;
+  font-size: 1rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown > div::before {
+  content: "El camino del guerrero";
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #8d2b27;
+  font-weight: 500;
+  font-size: clamp(1.7rem, 3.1vw, 2.5rem);
+  letter-spacing: -.04em;
+  line-height: 1.2;
+  margin-bottom: 1.3rem;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p {
+  margin: 0 0 .95em;
+  color: var(--cw-paper-ink) !important;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(~ hr) {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  font-style: italic;
+  border-left: 1px solid #bb8070;
+  padding-left: 1em;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown p:has(+ hr) {
+  font-family: inherit;
+  font-style: normal;
+  font-size: .9rem;
+  font-weight: 600;
+  border: 0;
+  border-left: 3px solid var(--cw-red);
+  padding: .8rem 1rem;
+  background: rgba(180, 57, 53, .075);
+  border-radius: 0 5px 5px 0;
+  white-space: pre-line;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--cw-red), rgba(180, 57, 53, .15), transparent);
+  margin: 1.65rem 0;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown a {
+  color: #8d2b27 !important;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+/* Historial y actividad: decoración ligera para no alterar la
+   legibilidad, los colores semánticos ni la funcionalidad de OGS. */
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) h2,
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .activity-card h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) h2::after {
+  content: "";
+  display: block;
+  width: 2.3rem;
+  height: 2px;
+  margin-top: .35rem;
+  background: var(--cw-red);
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) .Card:not(:has(.about-container)) {
+  border: 1px solid var(--cw-line);
+  border-top: 2px solid rgba(180, 57, 53, .65);
+  border-radius: 9px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .075);
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) :is(.GameHistoryTable, .review-history-table) th {
+  border-bottom: 1px solid var(--cw-line);
+}
+
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) :is(.GameHistoryTable, .review-history-table) tbody tr:hover {
+  box-shadow: inset 3px 0 0 var(--cw-red);
+}
+
+/* Indicador de teclado visible y respeto a las preferencias de movimiento. */
+.User.container:has(.profile-card .username a[data-player-id="1906421"]) :is(a, button, input, select, [role="switch"]):focus-visible {
+  outline: 2px solid #bf7060;
+  outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+  .User.container:has(.profile-card .username a[data-player-id="1906421"]) {
+    padding-top: .5rem;
+  }
+
+  .User.container:has(.profile-card .username a[data-player-id="1906421"]) .profile-card {
+    padding: 12px 8px;
+    background-image:
+      linear-gradient(180deg, transparent 0%, #17191a 73%),
+      radial-gradient(circle at 50% 23%, #a73732 0%, #732b2b 24%, transparent 24.5%),
+      linear-gradient(130deg, #34302b, #17191a) !important;
+    border-radius: 8px;
+  }
+
+  .User.container:has(.profile-card .username a[data-player-id="1906421"]) .about-markdown {
+    font-size: .96rem;
+  }
+}
